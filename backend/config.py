@@ -9,10 +9,10 @@ PROJECT_ROOT = BACKEND_DIR.parent
 UPLOAD_DIR = PROJECT_ROOT / "uploads"
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
-for env_file in (".env.example", ".env", ".env.local"):
+for env_file in (".env.local", ".env", ".env.example"):
     env_path = PROJECT_ROOT / env_file
     if env_path.exists():
-        load_dotenv(dotenv_path=env_path, override=True)
+        load_dotenv(dotenv_path=env_path, override=False)
 
 HOST = os.getenv("HOST", "0.0.0.0")
 PORT = int(os.getenv("PORT", "8000"))
