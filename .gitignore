@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+.tools/
+venv/
+__pycache__/
+*.pyc
+dist/
+.env
+.env.local
+.streamlit/secrets.toml
+kisan_market.db
+kisan-vigyaan-agrimarket.zip
+uploads/
+.pytest_cache/
